@@ -1,0 +1,9 @@
+node_modules/
+*.log
+待发.jsonl
+已发.jsonl
+轮询状态.json
+
+# 个人图库和它的状态目录别不小心传上来
+stickers/
+.dsh-sticker/

@@ -1,0 +1,33 @@
+{
+  "name": "dsh-sticker",
+  "version": "0.1.0",
+  "description": "dsh-sticker：给 DSH 一个 say_pic 工具，让它在会话里真的发一张表情包，而不是 emoji 或路径。",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "sticker",
+    "plugin"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

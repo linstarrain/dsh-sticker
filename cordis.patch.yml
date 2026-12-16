@@ -1,0 +1,5 @@
+# 包内自带：挂载时自动 insert 这一条（id 必须和包名一致）。
+# profile 的 cordis.patch.yml 里不用再写同 id；想关掉才在 profile 里写 disabled: true。
+- id: dsh-sticker
+  name: dsh-sticker
+  disabled: false
