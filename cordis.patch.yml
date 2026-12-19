@@ -1,0 +1,5 @@
+# dsh-sticker：DSH 表情包发图
+# id 必须与包名一致（DSH 会拿它当配置命名空间）。
+- insert:
+    - id: dsh-sticker
+      name: 'dsh-sticker'

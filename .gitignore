@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 个人表情包图库和插件运行状态，不要提交
+stickers/
+.dsh-sticker/
+待发.jsonl
+已发.jsonl
+轮询状态.json
+发送失败.log
+库配置.json
+_已删/
