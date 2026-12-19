@@ -39,5 +39,6 @@
         "@deepseek-ai/dsh-client-ui-conversation"
       ]
     }
-  }
+  },
+  "author": "芝士仓鼠鼠"
 }
