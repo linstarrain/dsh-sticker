@@ -1,7 +1,7 @@
 {
   "name": "dsh-sticker",
-  "version": "2.0.0",
-  "description": "dsh-sticker V2.0：DSH 表情包发图插件 —— say_pic 工具 + 输入框右侧「表情包库」（分类、排序、改名、软删撤回、放图/拖拽/粘贴、单击进草稿双击只发、今日热点搜图入口；随机三次彩蛋台词 + 音效）。",
+  "version": "2.1.0",
+  "description": "dsh-sticker V2.1：DSH 表情包发图插件 —— say_pic 工具 + 输入框右侧「表情包库」（分类、排序、改名、软删撤回、放图/拖拽/粘贴、单击进草稿双击只发、今日热点搜图入口；随机三次彩蛋台词 + 音效；第一次成功用后弹一次实底求 Star 小卡片，点过不再弹）。",
   "license": "MIT",
   "keywords": [
     "dsh",
